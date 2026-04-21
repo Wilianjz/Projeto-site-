@@ -1,4 +1,1 @@
-Nomes:
-Maurício Kauã Soares
-Wilian Janes Zanchin
-kal-el vinicius da silva medeiros
+Nomes: Maurício Kauã Soares, Wilian Janes Zanchin e kal-el vinicius da silva medeiros
